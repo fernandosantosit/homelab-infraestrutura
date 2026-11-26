@@ -1,0 +1,4 @@
+# nunca enviar senhas reais ou backups
+*.tar.gz
+*.local.conf
+*.env
